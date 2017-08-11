@@ -27,5 +27,5 @@ Now, take a closer look at the RPi pinout presented on the [adafruit](https://le
 </p>
 
 <p align="center">
-<img align="center" src=http://turtlerover.com/open-source-img/img/SWD-STM-RPi-connection.png width="512">
+<img align="center" src=http://turtlerover.com/open-source-img/img/SWD-STM-RPi-connection2.png>
 </p>
