@@ -17,7 +17,7 @@ Where the last page was the most vital for us. It describes exactly the same wha
 First thing to do is to download the datasheet of your microcontroller and find which pins are enabled as SWD:
 
 <p align="center">
-<img align="center" src=http://turtlerover.com/open-source/img/SWD-STM32.png width="512">
+<img align="center" src=http://turtlerover.com/open-source-img/img/SWD-STM32.png width="512">
 </p>
 
 Now, take a closer look at the RPi pinout presented on the [adafruit](https://learn.adafruit.com/programming-microcontrollers-using-openocd-on-raspberry-pi/wiring-and-test):
