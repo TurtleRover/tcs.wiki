@@ -136,3 +136,38 @@ If everything is fine, you should see:
 </p>
 
 The last test is to establish telnet connection from local computer and Raspberry Pi. Leave the openocd running on RPi and on local computer execute: ```telnet 192.168.2.109 4444```. Remember to change the IP! You should get the connection now. Type ```exit``` to quit.
+
+## Install OpenOCD Eclipse plugin
+
+To use OpenOCD remotely you need to install the *GNU ARM C/C++ OpenOCD Debugging* plugin. [Here](https://gnu-mcu-eclipse.github.io/debug/install/) you'll find a great tutorial how to do it.
+
+## Set Rut Configurations
+To use wireless programming and debugging in an existing project you have change Run Configurations.
++ Open your project in eclipse and select **Run** -> **Run Configurations...**
++ In the new window right-click on the **GDB OpenOCD Debugging** and choose **New**
+<p align="center">
+<img align="center" src=http://turtlerover.com/open-source-img/img/eclipse-openocd-1.png>
+</p>
+
++ Give a good name to the configuration and change the settings in **Debugger** tab:
+<p align="center">
+<img align="center" src=http://turtlerover.com/open-source-img/img/eclipse-openocd-2.png>
+</p>
+
++ Repeat the above step (with the same configuration) for **Debug Configurations** -> **GDB OpenOCD Debugging**
++ In the same window add the *GDB Hardware Debugging Configuration* with following settings:
+<p align="center">
+<img align="center" src=http://turtlerover.com/open-source-img/img/eclipse-openocd-4.png>
+</p>
+
+# Test it!
+Write some mind blowing software, run ```sudo openocd``` on Raspberry and run it!
+<p align="center">
+<img align="center" src=http://turtlerover.com/open-source-img/img/eclipse-openocd-5.png>
+</p>
+
+You should be able trace the program and all the registers values in real-time :wink: Have fun!
+
+<p align="center">
+<img align="center" src=http://turtlerover.com/open-source-img/img/eclipse-openocd-3.png>
+</p>
