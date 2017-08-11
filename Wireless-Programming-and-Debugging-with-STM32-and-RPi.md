@@ -102,3 +102,19 @@ init
 targets
 reset halt
 ```
+
+Find some cosy place on your SD card, create a file named ```openocd.cfg``` and paste there the above code.
+
+## Verify electronics
+To verify whether everything works smooth and nice, go to the directory where you placed ```openocd.cfg``` file and type:
+```bash
+sudo openocd
+```
+Now, you should see something similar:
+
+<p align="center">
+<img align="center" src=http://turtlerover.com/open-source-img/img/turtle-openocd.png>
+</p>
+
+# Eclipse
+It's possible, but it's difficult, to flash and debug software directly from the shell. That's why it would be nice to configure Eclipse to be compatible with OpenOCD programming and debugging.
