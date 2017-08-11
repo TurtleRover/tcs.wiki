@@ -33,3 +33,23 @@ Note the **difference in pin numbering**! On the adafruit website authors use th
 </p>
 
 Make sure you make the wiring correctly in your project!
+
+# OpenOCD
+
+
+
+```bash
+source [find interface/raspberrypi2-native.cfg]
+transport select swd
+
+set WORKAREASIZE 0x2000
+source [find target/stm32f0x.cfg]
+
+reset_config srst_only srst_nogate
+adapter_nsrst_delay 100
+adapter_nsrst_assert_width 100
+
+init
+targets
+reset halt
+```
