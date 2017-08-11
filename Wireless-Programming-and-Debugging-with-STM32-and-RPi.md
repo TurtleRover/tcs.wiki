@@ -10,6 +10,7 @@ Here you can find all the sources which helped us while working on this feature:
 + https://stackoverflow.com/questions/5535110/stm32-gdb-openocd-commands-and-initialization-for-flash-and-ram-debugging
 + http://openocd.org/doc/html/index.html
 + https://learn.adafruit.com/programming-microcontrollers-using-openocd-on-raspberry-pi/wiring-and-test
++ https://learn.adafruit.com/programming-microcontrollers-using-openocd-on-raspberry-pi/compiling-openocd
 
 Where the last page was the most vital for us. It describes exactly the same what we wanted to achieve, but with Arduino instead of STM32 microcontroller.
 
@@ -36,7 +37,14 @@ Make sure you make the wiring correctly in your project!
 
 # OpenOCD
 
+> The Open On-Chip Debugger (OpenOCD) aims to provide debugging, in-system programming and boundary-scan testing for embedded target devices.
 
+[OpenOCD Project Website](http://www.openocd.net)
+
+We use OpenOCD defined rules to enable STM32 programming directly from Raspberry Pi microprocessor.
+
+## Installing OpenOCD on Raspberry Pi
+Unfortunately OpenOCD isn't available from the repositories and we need to compile it from scratch. From the other side on [here](https://learn.adafruit.com/programming-microcontrollers-using-openocd-on-raspberry-pi/compiling-openocd) you can find excellent tutorial how to do it.
 
 ```bash
 source [find interface/raspberrypi2-native.cfg]
