@@ -118,3 +118,18 @@ Now, you should see something similar:
 
 # Eclipse
 It's possible, but it's difficult, to flash and debug software directly from the shell. That's why it would be nice to configure Eclipse to be compatible with OpenOCD programming and debugging.
+
+## Ensure GDB is able to establish connection with OpenOCD
+First of all we need to be sure that nothing blocks connection.
++ On **Raspberry Pi** execute ```sudo openocd```
++ On **local computer** launch arm-gdb by executing ```arm-none-eabi-gdb```
+
+If everything is fine, you should see:
++ On **local computer**
+<p align="center">
+<img align="center" src=http://turtlerover.com/open-source-img/img/gdb-local-computer.png>
+</p>
++ On **Raspberry Pi**
+<p align="center">
+<img align="center" src=http://turtlerover.com/open-source-img/img/gdb-rpi.png>
+</p>
