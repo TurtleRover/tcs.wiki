@@ -22,4 +22,6 @@ First thing to do is to download the datasheet of your microcontroller and find 
 
 Now, take a closer look at the RPi pinout presented on the [adafruit](https://learn.adafruit.com/programming-microcontrollers-using-openocd-on-raspberry-pi/wiring-and-test):
 
+<p align="center">
 <img align="center" src=https://cdn-learn.adafruit.com/assets/assets/000/031/318/medium800/raspberry_pi_SWDPinoutPi2.png width="512">
+</p>
