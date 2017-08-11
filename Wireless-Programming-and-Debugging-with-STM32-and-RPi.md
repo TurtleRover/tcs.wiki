@@ -122,14 +122,18 @@ It's possible, but it's difficult, to flash and debug software directly from the
 ## Ensure GDB is able to establish connection with OpenOCD
 First of all we need to be sure that nothing blocks connection.
 + On **Raspberry Pi** execute ```sudo openocd```
-+ On **local computer** launch arm-gdb by executing ```arm-none-eabi-gdb```
++ On **local computer** launch arm-gdb by executing ```arm-none-eabi-gdb``` and then ```target remote 192.168.2.109:3333``` where ```192.168.2.109``` is the IP address of Raspberry Pi
 
 If everything is fine, you should see:
 + On **local computer**
 <p align="center">
 <img align="center" src=http://turtlerover.com/open-source-img/img/gdb-local-computer.png>
 </p>
+
 + On **Raspberry Pi**
 <p align="center">
 <img align="center" src=http://turtlerover.com/open-source-img/img/gdb-rpi.png>
 </p>
+
+## Install OpenOCD Eclipse plugin
+To use OpenOCD remotely you need to install the *GNU ARM C/C++ OpenOCD Debugging* plugin. [Here](https://gnu-mcu-eclipse.github.io/debug/install/) you'll find a great tutorial how to do it.
