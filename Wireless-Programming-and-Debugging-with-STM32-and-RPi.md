@@ -135,5 +135,4 @@ If everything is fine, you should see:
 <img align="center" src=http://turtlerover.com/open-source-img/img/gdb-rpi.png>
 </p>
 
-## Install OpenOCD Eclipse plugin
-To use OpenOCD remotely you need to install the *GNU ARM C/C++ OpenOCD Debugging* plugin. [Here](https://gnu-mcu-eclipse.github.io/debug/install/) you'll find a great tutorial how to do it.
+The last test is to establish telnet connection from local computer and Raspberry Pi. Leave the openocd running on RPi and on local computer execute: ```telnet 192.168.2.109 4444```. Remember to change the IP! You should get the connection now. Type ```exit``` to quit.
