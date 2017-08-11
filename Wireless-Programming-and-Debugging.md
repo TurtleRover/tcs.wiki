@@ -1,0 +1,1 @@
+One of the main feature of Turtle's electronics is wireless programming and debugging of embedded electronics - in our case STM32F030. But the presented steps can be easily adapted to any other microcontroller which supports SWD - Serial Wire Debug.
