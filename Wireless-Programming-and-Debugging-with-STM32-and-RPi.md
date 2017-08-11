@@ -26,8 +26,10 @@ Now, take a closer look at the RPi pinout presented on the [adafruit](https://le
 <img align="center" src=https://cdn-learn.adafruit.com/assets/assets/000/031/318/medium800/raspberry_pi_SWDPinoutPi2.png width="512">
 </p>
 
-
+Note the **difference in pin numbering**! On the adafruit website authors use the numbers directly from the processor, not the header numbers as most of us used to.
 
 <p align="center">
 <a href="http://turtlerover.com/open-source-img/img/SWD-STM-RPi-connection2.png" target="_blank"><img align="center" src=http://turtlerover.com/open-source-img/img/SWD-STM-RPi-connection2.png></a>
 </p>
+
+Make sure you make the wiring correctly in your project!
