@@ -11,3 +11,5 @@ Here you can find all the sources which helped us while working on this feature:
 + http://openocd.org/doc/html/index.html
 
 # Let's start with electronics
+First thing to do is to download the datasheet of your microcontroller and find which pins are enabled as SWD:
+![](http://turtlerover.com/open-source/img/SWD-STM32.png)
