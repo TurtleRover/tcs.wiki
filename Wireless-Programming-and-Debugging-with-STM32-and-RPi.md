@@ -25,3 +25,7 @@ Now, take a closer look at the RPi pinout presented on the [adafruit](https://le
 <p align="center">
 <img align="center" src=https://cdn-learn.adafruit.com/assets/assets/000/031/318/medium800/raspberry_pi_SWDPinoutPi2.png width="512">
 </p>
+
+<p align="center">
+<img align="center" src=http://turtlerover.com/open-source-img/img/SWD-STM-RPi-connection.png width="512">
+</p>
