@@ -9,7 +9,14 @@ Here you can find all the sources which helped us while working on this feature:
 + http://vedder.se/2012/12/debugging-the-stm32f4-using-openocd-gdb-and-eclipse/
 + https://stackoverflow.com/questions/5535110/stm32-gdb-openocd-commands-and-initialization-for-flash-and-ram-debugging
 + http://openocd.org/doc/html/index.html
++ https://learn.adafruit.com/programming-microcontrollers-using-openocd-on-raspberry-pi/wiring-and-test
+
+Where the last page was the most vital for us. It describes exactly the same what we wanted to achieve, but with Arduino instead of STM32 microcontroller.
 
 # Let's start with electronics
 First thing to do is to download the datasheet of your microcontroller and find which pins are enabled as SWD:
-![](http://turtlerover.com/open-source/img/SWD-STM32.png)
+<img align="center" src=http://turtlerover.com/open-source/img/SWD-STM32.png width="512">
+
+Now, take a closer look at the RPi pinout presented on the [adafruit](https://learn.adafruit.com/programming-microcontrollers-using-openocd-on-raspberry-pi/wiring-and-test):
+
+<img src=https://cdn-learn.adafruit.com/assets/assets/000/031/318/medium800/raspberry_pi_SWDPinoutPi2.png width="512">
